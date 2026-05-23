@@ -2,7 +2,7 @@ import React from 'react'
 
 const LocationSection = () => {
   return (
-    <div className="w-full bg-gray-100 py-12 sm:py-16 md:py-24 px-4 sm:px-8 md:px-20" style={{ backgroundColor: '#f5f5f5' }}>
+    <div id="location" className="w-full bg-gray-100 py-12 sm:py-16 md:py-24 px-4 sm:px-8 md:px-20" style={{ backgroundColor: '#f5f5f5' }}>
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-start">
           {/* Left Side - Image */}

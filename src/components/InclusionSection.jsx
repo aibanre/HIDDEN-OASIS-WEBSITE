@@ -2,10 +2,10 @@ import React from 'react'
 
 const InclusionSection = () => {
   return (
-    <div className="w-full relative bg-amber-100" style={{ backgroundColor: '#DDC8AA' }}>
+    <div id="facilities" className="w-full relative bg-amber-100" style={{ backgroundColor: '#DDC8AA' }}>
       {/* Decorative left border text */}
-      <div className="hidden lg:flex absolute left-0 top-0 bottom-0 w-12 lg:w-16 text-amber-100 text-xs font-semibold flex-col justify-center items-center py-8 overflow-hidden" style={{ backgroundColor: '#161616', writingMode: 'vertical-rl', textOrientation: 'mixed', lineHeight: '2.5', fontFamily: 'Aboreto', whiteSpace: 'nowrap' }}>
-        HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS • HIDDEN OASIS 
+      <div className="hidden lg:flex absolute left-0 top-0 bottom-0 w-12 lg:w-16 text-white text-xs font-semibold flex-col justify-center items-center py-8 overflow-hidden" style={{ backgroundColor: '#161616', writingMode: 'vertical-rl', textOrientation: 'mixed', lineHeight: '2.5', fontFamily: 'Aboreto', whiteSpace: 'nowrap' }}>
+        HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS ● HIDDEN OASIS 
       </div>
 
       <div className="w-full px-4 sm:px-8 md:pl-20 md:pr-20 lg:pl-20 lg:pr-20 py-12 sm:py-16 md:py-20">

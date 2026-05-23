@@ -47,7 +47,7 @@ const RoomSection = () => {
   ]
 
   return (
-    <div className="w-full min-h-screen relative" style={{ backgroundImage: "url('./The Resort Experience.png')", backgroundSize: 'cover', backgroundPosition: 'center' }}>
+    <div id="rooms" className="w-full min-h-screen relative" style={{ backgroundImage: "url('./The Resort Experience.png')", backgroundSize: 'cover', backgroundPosition: 'center' }}>
       <div className="w-full px-4 sm:px-8 md:px-16 lg:px-20 py-12 sm:py-16 md:py-20">
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-black mb-8 sm:mb-12 md:mb-16 text-center">The Resort Experience</h1>
         
